@@ -38,16 +38,3 @@ Building clean software, automating workflows, and aiming to be among the best.
 
 <br>
 
----
-
-<div align="center">
-
-**Find me around the web**
-
-<br>
-
-<a href="https://www.linkedin.com/in/adriel-isai-rodriguez-pacheco-268693225/" target="_blank">
-  <img src="https://github.com/adrielisa/Icons/blob/main/social%20media/linkedin.png" width="26" alt="LinkedIn" />
-</a>
-
-</div>
